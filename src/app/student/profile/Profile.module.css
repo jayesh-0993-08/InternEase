@@ -1,0 +1,513 @@
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.stats {
+    display: flex;
+    gap: 2.5rem;
+    margin: 1.5rem 0;
+}
+
+.statItem strong {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+.statItem span {
+    color: var(--secondary);
+}
+
+.name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.bio {
+    line-height: 1.5;
+    color: var(--foreground);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.projectCard {
+    aspect-ratio: 1;
+    /* Square like Instagram */
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+}
+
+.projectImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.projectCard:hover .projectImage {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    gap: 1rem;
+}
+
+.projectCard:hover .overlay {
+    opacity: 1;
+}
+
+/* Modal Styles */
+.modalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.modalContent {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    animation: slideUp 0.3s ease-out;
+}
+
+.modalHeader {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--card-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modalHeader h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--foreground);
+}
+
+.closeBtn {
+    background: none;
+    border: none;
+    color: var(--secondary);
+    font-size: 1.5rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0.25rem;
+}
+
+.menuList {
+    display: flex;
+    flex-direction: column;
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    background: none;
+    border: none;
+    color: var(--foreground);
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 0.95rem;
+    width: 100%;
+}
+
+.menuItem:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.menuIcon {
+    font-size: 1.25rem;
+    width: 24px;
+    text-align: center;
+}
+
+.menuDivider {
+    height: 1px;
+    background: var(--card-border);
+    margin: 0.5rem 0;
+}
+
+.logoutItem {
+    color: #ff4d4f;
+}
+
+.logoutItem:hover {
+    background: rgba(255, 77, 79, 0.1);
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    color: var(--secondary);
+    font-size: 1.25rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.2s;
+}
+
+.backBtn:hover {
+    color: var(--foreground);
+}
+
+.settingsContent {
+    padding: 1.5rem;
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.settingsForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.formGroup label {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    font-weight: 500;
+}
+
+.formInput {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 0.75rem;
+    color: var(--foreground);
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.formInput:focus {
+    border-color: var(--primary);
+}
+
+.toggleGroup {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+}
+
+.toggleLabel {
+    display: flex;
+    flex-direction: column;
+}
+
+.toggleLabel span:first-child {
+    font-size: 0.95rem;
+    color: var(--foreground);
+    font-weight: 500;
+}
+
+.toggleLabel span:last-child {
+    font-size: 0.8rem;
+    color: var(--secondary);
+}
+
+.switch {
+    width: 44px;
+    height: 24px;
+    background: var(--card-border);
+    border-radius: 12px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.switchActive {
+    background: var(--primary);
+}
+
+.switchHandle {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.2s;
+}
+
+.switchActive .switchHandle {
+    transform: translateX(20px);
+}
+
+.loginItem {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.loginItem:last-child {
+    border-bottom: none;
+}
+
+.loginHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+}
+
+.loginDevice {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.loginStatus {
+    font-size: 0.8rem;
+    color: #10b981;
+}
+
+.loginMeta {
+    font-size: 0.85rem;
+    color: var(--secondary);
+}
+
+.faqItem {
+    margin-bottom: 1.5rem;
+}
+
+.faqQuestion {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.faqAnswer {
+    font-size: 0.9rem;
+    color: var(--secondary);
+    line-height: 1.5;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Project Modal (Instagram Style) */
+.projectModalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 2rem;
+}
+
+.projectModalContent {
+    background: #000;
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    height: 85vh;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.projectModalImageArea {
+    flex: 1.5;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid var(--card-border);
+}
+
+.projectModalImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.projectModalSide {
+    flex: 1;
+    background: var(--card-bg);
+    display: flex;
+    flex-direction: column;
+}
+
+.projectModalHeader {
+    padding: 1rem;
+    border-bottom: 1px solid var(--card-border);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.projectModalComments {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.comment {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.commentContent {
+    line-height: 1.4;
+}
+
+.projectModalFooter {
+    padding: 1rem;
+    border-top: 1px solid var(--card-border);
+}
+
+.actionIcons {
+    display: flex;
+    gap: 1.25rem;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.actionIcon {
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+    display: flex;
+}
+
+.actionIcon:hover {
+    opacity: 0.7;
+}
+
+.actionIcon:active {
+    transform: scale(0.9);
+}
+
+.likesCount {
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.postDate {
+    font-size: 0.7rem;
+    color: var(--secondary);
+    text-transform: uppercase;
+}
+
+.commentInputArea {
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--card-border);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.commentInput {
+    flex: 1;
+    background: none;
+    border: none;
+    color: var(--foreground);
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.postCommentBtn {
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.postCommentBtn:not(:disabled) {
+    opacity: 1;
+}
+
+.projectModalClose {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    color: white;
+    font-size: 2.5rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    z-index: 2005;
+    transition: transform 0.2s;
+}
+
+.projectModalClose:hover {
+    transform: scale(1.1);
+}

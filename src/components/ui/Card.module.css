@@ -1,0 +1,22 @@
+.card {
+    background: var(--card-bg);
+    /* Fallback or specific card, usually use globals .glass-card for hover effects */
+    /* We can leverage the global classes defined in globals.css or define scoped ones here */
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    border: 1px solid var(--card-border);
+}
+
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+.clean {
+    background: var(--card-bg);
+    border: none;
+    box-shadow: none;
+}

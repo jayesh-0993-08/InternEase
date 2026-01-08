@@ -1,0 +1,1302 @@
+[
+    {
+        "id": 1,
+        "company": "Tata Consultancy Services (TCS)",
+        "logo": "https://logo.clearbit.com/tcs.com",
+        "title": "Software Engineering Intern",
+        "location": "Mumbai",
+        "salary": "₹25k - ₹35k",
+        "tags": [
+            "Java",
+            "SQL"
+        ],
+        "recruiter": {
+            "name": "Rajesh"
+        },
+        "applications": 1200,
+        "status": "Verified",
+        "score": 8.5,
+        "posted": "2 days ago",
+        "reqs": "Bachelor's in CS, Basic Java knowledge",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 2,
+        "company": "Zomato",
+        "logo": "https://logo.clearbit.com/zomato.com",
+        "title": "Product Design Intern",
+        "location": "Gurugram",
+        "salary": "₹40k - ₹50k",
+        "tags": [
+            "Figma",
+            "UI/UX"
+        ],
+        "recruiter": {
+            "name": "Ananya"
+        },
+        "applications": 450,
+        "status": "New",
+        "score": 9.2,
+        "posted": "Today",
+        "reqs": "Portfolio required, Proficiency in Figma",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 3,
+        "company": "Reliance Industries",
+        "logo": "https://logo.clearbit.com/ril.com",
+        "title": "Digital Marketing Intern",
+        "location": "Navi Mumbai",
+        "salary": "₹20k - ₹30k",
+        "tags": [
+            "SEO",
+            "Marketing"
+        ],
+        "recruiter": {
+            "name": "Vikram"
+        },
+        "applications": 800,
+        "status": "Verified",
+        "score": 7.8,
+        "posted": "5 days ago",
+        "reqs": "Active social media presence, Excellent writing skills",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Marketing",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 4,
+        "company": "Infosys",
+        "logo": "https://logo.clearbit.com/infosys.com",
+        "title": "Systems Engineer Trainee",
+        "location": "Bangalore",
+        "salary": "₹30k - ₹40k",
+        "tags": [
+            "Python",
+            "Cloud"
+        ],
+        "recruiter": {
+            "name": "Suman"
+        },
+        "applications": 2000,
+        "status": "Top Match",
+        "score": 8.9,
+        "posted": "1 week ago",
+        "reqs": "Strong problem solving, Analytical mind",
+        "type": "Remote",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 5,
+        "company": "Swiggy",
+        "logo": "https://logo.clearbit.com/swiggy.com",
+        "title": "Backend Development Intern",
+        "location": "Bangalore",
+        "salary": "₹45k - ₹60k",
+        "tags": [
+            "Go",
+            "Node.js"
+        ],
+        "recruiter": {
+            "name": "Kunal"
+        },
+        "applications": 600,
+        "status": "Verified",
+        "score": 9.5,
+        "posted": "3 days ago",
+        "reqs": "Knowledge of REST APIs, Node.js basics",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 6,
+        "company": "Flipkart",
+        "logo": "https://logo.clearbit.com/flipkart.com",
+        "title": "Data Analyst Intern",
+        "location": "Bangalore",
+        "salary": "₹35k - ₹45k",
+        "tags": [
+            "Python",
+            "SQL"
+        ],
+        "recruiter": {
+            "name": "Meera"
+        },
+        "applications": 950,
+        "status": "Verified",
+        "score": 8.7,
+        "posted": "4 days ago",
+        "reqs": "SQL proficiency, Basic Python for Data Analysis",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 7,
+        "company": "Paytm",
+        "logo": "https://logo.clearbit.com/paytm.com",
+        "title": "Full Stack Web Intern",
+        "location": "Noida",
+        "salary": "₹30k - ₹45k",
+        "tags": [
+            "React",
+            "Express"
+        ],
+        "recruiter": {
+            "name": "Arjun"
+        },
+        "applications": 550,
+        "status": "Top Match",
+        "score": 9.0,
+        "posted": "Today",
+        "reqs": "MERN stack knowledge",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 8,
+        "company": "Ola Electric",
+        "logo": "https://logo.clearbit.com/olaelectric.in",
+        "title": "Embedded Systems Intern",
+        "location": "Bangalore",
+        "salary": "₹40k - ₹55k",
+        "tags": [
+            "C++",
+            "IoT"
+        ],
+        "recruiter": {
+            "name": "Siddharth"
+        },
+        "applications": 300,
+        "status": "Verified",
+        "score": 8.4,
+        "posted": "6 days ago",
+        "reqs": "C++ proficiency, Basic hardware knowledge",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 9,
+        "company": "HCL Tech",
+        "logo": "https://logo.clearbit.com/hcltech.com",
+        "title": "Cybersecurity Trainee",
+        "location": "Chennai",
+        "salary": "₹25k - ₹35k",
+        "tags": [
+            "Network",
+            "Linux"
+        ],
+        "recruiter": {
+            "name": "Pooja"
+        },
+        "applications": 700,
+        "status": "Verified",
+        "score": 8.2,
+        "posted": "2 weeks ago",
+        "reqs": "Understanding of OS and networks",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 10,
+        "company": "Wipro",
+        "logo": "https://logo.clearbit.com/wipro.com",
+        "title": "AI/ML Research Intern",
+        "location": "Hyderabad",
+        "salary": "₹35k - ₹50k",
+        "tags": [
+            "Python",
+            "TensorFlow"
+        ],
+        "recruiter": {
+            "name": "Neha"
+        },
+        "applications": 850,
+        "status": "Verified",
+        "score": 9.4,
+        "posted": "1 day ago",
+        "reqs": "Strong Math and Python background",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 11,
+        "company": "Razorpay",
+        "logo": "https://logo.clearbit.com/razorpay.com",
+        "title": "Frontend Intern",
+        "location": "Bangalore",
+        "salary": "₹40k",
+        "tags": [
+            "React",
+            "TypeScript"
+        ],
+        "recruiter": {
+            "name": "Sahil"
+        },
+        "applications": 320,
+        "status": "Verified",
+        "score": 9.1,
+        "posted": "2 days ago",
+        "reqs": "React/Redux knowledge",
+        "type": "Remote",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 12,
+        "company": "Cred",
+        "logo": "https://logo.clearbit.com/cred.club",
+        "title": "UI Designer Intern",
+        "location": "Bangalore",
+        "salary": "₹50k",
+        "tags": [
+            "Figma",
+            "Design"
+        ],
+        "recruiter": {
+            "name": "Tanya"
+        },
+        "applications": 180,
+        "status": "Verified",
+        "score": 8.8,
+        "posted": "3 days ago",
+        "reqs": "High quality portfolio",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 13,
+        "company": "PhonePe",
+        "logo": "https://logo.clearbit.com/phonepe.com",
+        "title": "Android Intern",
+        "location": "Bangalore",
+        "salary": "₹45k",
+        "tags": [
+            "Kotlin",
+            "Android"
+        ],
+        "recruiter": {
+            "name": "Aman"
+        },
+        "applications": 250,
+        "status": "Verified",
+        "score": 9.3,
+        "posted": "1 day ago",
+        "reqs": "Kotlin/Java experience",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 14,
+        "company": "Zoho",
+        "logo": "https://logo.clearbit.com/zoho.com",
+        "title": "Customer Success Intern",
+        "location": "Chennai",
+        "salary": "₹20k",
+        "tags": [
+            "CRM",
+            "Sales"
+        ],
+        "recruiter": {
+            "name": "Priya"
+        },
+        "applications": 400,
+        "status": "Verified",
+        "score": 8.0,
+        "posted": "4 days ago",
+        "reqs": "Strong communication",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Sales",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 15,
+        "company": "Postman",
+        "logo": "https://logo.clearbit.com/postman.com",
+        "title": "API Engineer Intern",
+        "location": "Bangalore",
+        "salary": "₹60k",
+        "tags": [
+            "API",
+            "Node.js"
+        ],
+        "recruiter": {
+            "name": "Abhinav"
+        },
+        "applications": 150,
+        "status": "Verified",
+        "score": 9.7,
+        "posted": "Today",
+        "reqs": "REST/GraphQL knowledge",
+        "type": "Remote",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 16,
+        "company": "InMobi",
+        "logo": "https://logo.clearbit.com/inmobi.com",
+        "title": "Data Scientist Intern",
+        "location": "Bangalore",
+        "salary": "₹55k",
+        "tags": [
+            "Python",
+            "ML"
+        ],
+        "recruiter": {
+            "name": "Rishabh"
+        },
+        "applications": 220,
+        "status": "Verified",
+        "score": 8.9,
+        "posted": "5 days ago",
+        "reqs": "Statistical modeling skills",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 17,
+        "company": "ShareChat",
+        "logo": "https://logo.clearbit.com/sharechat.com",
+        "title": "Content Strategist",
+        "location": "Bangalore",
+        "salary": "₹25k",
+        "tags": [
+            "Content",
+            "SEO"
+        ],
+        "recruiter": {
+            "name": "Shruti"
+        },
+        "applications": 600,
+        "status": "Verified",
+        "score": 7.6,
+        "posted": "1 week ago",
+        "reqs": "Creativity and trend awareness",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Marketing",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 18,
+        "company": "Freshworks",
+        "logo": "https://logo.clearbit.com/freshworks.com",
+        "title": "Sales Intern",
+        "location": "Chennai",
+        "salary": "₹30k",
+        "tags": [
+            "Sales",
+            "B2B"
+        ],
+        "recruiter": {
+            "name": "Vivek"
+        },
+        "applications": 350,
+        "status": "Verified",
+        "score": 8.2,
+        "posted": "3 days ago",
+        "reqs": "Problem solving attitude",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Sales",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 19,
+        "company": "Meesho",
+        "logo": "https://logo.clearbit.com/meesho.com",
+        "title": "Operations Intern",
+        "location": "Bangalore",
+        "salary": "₹25k",
+        "tags": [
+            "Excel",
+            "Ops"
+        ],
+        "recruiter": {
+            "name": "Ankit"
+        },
+        "applications": 480,
+        "status": "Verified",
+        "score": 8.4,
+        "posted": "2 days ago",
+        "reqs": "Analytical thinking",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 20,
+        "company": "Nykaa",
+        "logo": "https://logo.clearbit.com/nykaa.com",
+        "title": "Fashion Intern",
+        "location": "Mumbai",
+        "salary": "₹15k",
+        "tags": [
+            "Fashion",
+            "Design"
+        ],
+        "recruiter": {
+            "name": "Kriti"
+        },
+        "applications": 900,
+        "status": "Verified",
+        "score": 7.2,
+        "posted": "4 days ago",
+        "reqs": "Passion for fashion",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 21,
+        "company": "Groww",
+        "logo": "https://logo.clearbit.com/groww.in",
+        "title": "Fintech Product Intern",
+        "location": "Bangalore",
+        "salary": "₹40k",
+        "tags": [
+            "Product",
+            "SQL"
+        ],
+        "recruiter": {
+            "name": "Nitin"
+        },
+        "applications": 300,
+        "status": "Verified",
+        "score": 9.0,
+        "posted": "1 day ago",
+        "reqs": "Interest in finance/investing",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Finance",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 22,
+        "company": "BigBasket",
+        "logo": "https://logo.clearbit.com/bigbasket.com",
+        "title": "Supply Chain Intern",
+        "location": "Bangalore",
+        "salary": "₹20k",
+        "tags": [
+            "Logistics",
+            "Excel"
+        ],
+        "recruiter": {
+            "name": "Suresh"
+        },
+        "applications": 500,
+        "status": "Verified",
+        "score": 7.8,
+        "posted": "5 days ago",
+        "reqs": "Management student preferred",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 23,
+        "company": "Lenskart",
+        "logo": "https://logo.clearbit.com/lenskart.com",
+        "title": "Retail Operations",
+        "location": "Noida",
+        "salary": "₹18k",
+        "tags": [
+            "Operations",
+            "Sales"
+        ],
+        "recruiter": {
+            "name": "Pankaj"
+        },
+        "applications": 420,
+        "status": "Verified",
+        "score": 7.5,
+        "posted": "3 days ago",
+        "reqs": "Good customer handling",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 24,
+        "company": "Unacademy",
+        "logo": "https://logo.clearbit.com/unacademy.com",
+        "title": "Educator Support",
+        "location": "Bangalore",
+        "salary": "₹22k",
+        "tags": [
+            "Admin",
+            "Support"
+        ],
+        "recruiter": {
+            "name": "Deepak"
+        },
+        "applications": 380,
+        "status": "Verified",
+        "score": 7.9,
+        "posted": "6 days ago",
+        "reqs": "Tech-savvy",
+        "type": "Remote",
+        "timing": "Part-time",
+        "category": "Operations",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 25,
+        "company": "Byju's",
+        "logo": "https://logo.clearbit.com/byjus.com",
+        "title": "Instructional Designer",
+        "location": "Bangalore",
+        "salary": "₹30k",
+        "tags": [
+            "Design",
+            "Content"
+        ],
+        "recruiter": {
+            "name": "Shweta"
+        },
+        "applications": 290,
+        "status": "Verified",
+        "score": 8.3,
+        "posted": "Today",
+        "reqs": "Knowledge of e-learning tools",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 26,
+        "company": "TATA Steel",
+        "logo": "https://logo.clearbit.com/tatasteel.com",
+        "title": "Mechanical Engineering Intern",
+        "location": "Jamshedpur",
+        "salary": "₹20k",
+        "tags": [
+            "AutoCAD",
+            "Design"
+        ],
+        "recruiter": {
+            "name": "Manish"
+        },
+        "applications": 1100,
+        "status": "Verified",
+        "score": 8.6,
+        "posted": "1 week ago",
+        "reqs": "Core Mechanical background",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 27,
+        "company": "HDFC Bank",
+        "logo": "https://logo.clearbit.com/hdfcbank.com",
+        "title": "Finance Intern",
+        "location": "Mumbai",
+        "salary": "₹15k",
+        "tags": [
+            "Finance",
+            "Accounting"
+        ],
+        "recruiter": {
+            "name": "Sumit"
+        },
+        "applications": 2500,
+        "status": "Verified",
+        "score": 7.4,
+        "posted": "1 month ago",
+        "reqs": "CFA/CA pursuing preferred",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Finance",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 28,
+        "company": "ICICI Bank",
+        "logo": "https://logo.clearbit.com/icicibank.com",
+        "title": "Sales Trainee",
+        "location": "Mumbai",
+        "salary": "₹12k",
+        "tags": [
+            "Sales",
+            "Finance"
+        ],
+        "recruiter": {
+            "name": "Rahul"
+        },
+        "applications": 3000,
+        "status": "Verified",
+        "score": 7.0,
+        "posted": "2 weeks ago",
+        "reqs": "Good communication skills",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Sales",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 29,
+        "company": "Adani Group",
+        "logo": "https://logo.clearbit.com/adani.com",
+        "title": "Civil Project Intern",
+        "location": "Ahmedabad",
+        "salary": "₹25k",
+        "tags": [
+            "Civil",
+            "Site"
+        ],
+        "recruiter": {
+            "name": "Sagar"
+        },
+        "applications": 800,
+        "status": "Verified",
+        "score": 8.2,
+        "posted": "4 days ago",
+        "reqs": "On-site visit experience",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 30,
+        "company": "JSW Steel",
+        "logo": "https://logo.clearbit.com/jsw.in",
+        "title": "Metallurgy Intern",
+        "location": "Bellary",
+        "salary": "₹18k",
+        "tags": [
+            "Metallurgy",
+            "Research"
+        ],
+        "recruiter": {
+            "name": "Vinay"
+        },
+        "applications": 200,
+        "status": "Verified",
+        "score": 8.8,
+        "posted": "5 days ago",
+        "reqs": "Academic excellence in Metallurgy",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 31,
+        "company": "Boat",
+        "logo": "https://logo.clearbit.com/boat-lifestyle.com",
+        "title": "Quality Control Intern",
+        "location": "Mumbai",
+        "salary": "₹20k",
+        "tags": [
+            "Hardware",
+            "QC"
+        ],
+        "recruiter": {
+            "name": "Sameer"
+        },
+        "applications": 450,
+        "status": "Verified",
+        "score": 8.1,
+        "posted": "2 days ago",
+        "reqs": "Basic electronics knowledge",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 32,
+        "company": "Mamaearth",
+        "logo": "https://logo.clearbit.com/mamaearth.in",
+        "title": "Influencer Marketing",
+        "location": "Gurugram",
+        "salary": "₹25k",
+        "tags": [
+            "Marketing",
+            "Influencer"
+        ],
+        "recruiter": {
+            "name": "Ruchi"
+        },
+        "applications": 600,
+        "status": "Verified",
+        "score": 8.5,
+        "posted": "3 days ago",
+        "reqs": "Strong social media network",
+        "type": "Remote",
+        "timing": "Part-time",
+        "category": "Marketing",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 33,
+        "company": "CureFit",
+        "logo": "https://logo.clearbit.com/cult.fit",
+        "title": "Fitness Program Design",
+        "location": "Bangalore",
+        "salary": "₹35k",
+        "tags": [
+            "Fitness",
+            "Health"
+        ],
+        "recruiter": {
+            "name": "Arpit"
+        },
+        "applications": 120,
+        "status": "Verified",
+        "score": 9.2,
+        "posted": "1 day ago",
+        "reqs": "Certified fitness trainer",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 34,
+        "company": "Delhivery",
+        "logo": "https://logo.clearbit.com/delhivery.com",
+        "title": "Logistics Analyst",
+        "location": "Gurugram",
+        "salary": "₹30k",
+        "tags": [
+            "Data",
+            "Logistics"
+        ],
+        "recruiter": {
+            "name": "Manoj"
+        },
+        "applications": 340,
+        "status": "Verified",
+        "score": 8.7,
+        "posted": "4 days ago",
+        "reqs": "Analytical mind",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 35,
+        "company": "PharmEasy",
+        "logo": "https://logo.clearbit.com/pharmeasy.in",
+        "title": "App Developer",
+        "location": "Mumbai",
+        "salary": "₹40k",
+        "tags": [
+            "React Native",
+            "Apps"
+        ],
+        "recruiter": {
+            "name": "Harsh"
+        },
+        "applications": 210,
+        "status": "Verified",
+        "score": 9.0,
+        "posted": "Today",
+        "reqs": "React Native proficiency",
+        "type": "Remote",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 36,
+        "company": "Spinny",
+        "logo": "https://logo.clearbit.com/spinny.com",
+        "title": "Automobile Tech Intern",
+        "location": "Gurugram",
+        "salary": "₹25k",
+        "tags": [
+            "Auto",
+            "Tech"
+        ],
+        "recruiter": {
+            "name": "Yash"
+        },
+        "applications": 150,
+        "status": "Verified",
+        "score": 8.4,
+        "posted": "2 days ago",
+        "reqs": "Interest in pre-owned cars",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 37,
+        "company": "BlueStone",
+        "logo": "https://logo.clearbit.com/bluestone.com",
+        "title": "Jewellery Designer Intern",
+        "location": "Bangalore",
+        "salary": "₹22k",
+        "tags": [
+            "CAD",
+            "Design"
+        ],
+        "recruiter": {
+            "name": "Anjali"
+        },
+        "applications": 90,
+        "status": "Verified",
+        "score": 9.5,
+        "posted": "6 days ago",
+        "reqs": "Rhino/JewelCAD knowledge",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 38,
+        "company": "Dunzo",
+        "logo": "https://logo.clearbit.com/dunzo.com",
+        "title": "City Operations",
+        "location": "Bangalore",
+        "salary": "₹28k",
+        "tags": [
+            "Operations",
+            "Strategy"
+        ],
+        "recruiter": {
+            "name": "Karthik"
+        },
+        "applications": 400,
+        "status": "Verified",
+        "score": 8.0,
+        "posted": "3 days ago",
+        "reqs": "Hands-on attitude",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 39,
+        "company": "UpGrad",
+        "logo": "https://logo.clearbit.com/upgrad.com",
+        "title": "Career Coach Intern",
+        "location": "Mumbai",
+        "salary": "₹25k",
+        "tags": [
+            "HR",
+            "Counseling"
+        ],
+        "recruiter": {
+            "name": "Sonal"
+        },
+        "applications": 550,
+        "status": "Verified",
+        "score": 7.7,
+        "posted": "5 days ago",
+        "reqs": "Good advising skills",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "HR",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 40,
+        "company": "Pristyn Care",
+        "logo": "https://logo.clearbit.com/pristyncare.com",
+        "title": "Medical Operations",
+        "location": "Gurugram",
+        "salary": "₹30k",
+        "tags": [
+            "Healthcare",
+            "Ops"
+        ],
+        "recruiter": {
+            "name": "Sushant"
+        },
+        "applications": 180,
+        "status": "Verified",
+        "score": 8.6,
+        "posted": "Today",
+        "reqs": "Healthcare knowledge",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 41,
+        "company": "Acko",
+        "logo": "https://logo.clearbit.com/acko.com",
+        "title": "Insurance Analyst",
+        "location": "Bangalore",
+        "salary": "₹35k",
+        "tags": [
+            "Finance",
+            "Data"
+        ],
+        "recruiter": {
+            "name": "Preeti"
+        },
+        "applications": 230,
+        "status": "Verified",
+        "score": 8.9,
+        "posted": "1 day ago",
+        "reqs": "Statistical proficiency",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Finance",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 42,
+        "company": "CoinDCX",
+        "logo": "https://logo.clearbit.com/coindcx.com",
+        "title": "Blockchain Developer",
+        "location": "Mumbai",
+        "salary": "₹55k",
+        "tags": [
+            "Solidity",
+            "Web3"
+        ],
+        "recruiter": {
+            "name": "Omkar"
+        },
+        "applications": 140,
+        "status": "Verified",
+        "score": 9.8,
+        "posted": "2 days ago",
+        "reqs": "Knowledge of Smart Contracts",
+        "type": "Remote",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 43,
+        "company": "WazirX",
+        "logo": "https://logo.clearbit.com/wazirx.com",
+        "title": "Crypto Researcher",
+        "location": "Mumbai",
+        "salary": "₹45k",
+        "tags": [
+            "Crypto",
+            "Research"
+        ],
+        "recruiter": {
+            "name": "Nischal"
+        },
+        "applications": 300,
+        "status": "Verified",
+        "score": 9.1,
+        "posted": "4 days ago",
+        "reqs": "Passion for DeFi",
+        "type": "Remote",
+        "timing": "Part-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 44,
+        "company": "Groww",
+        "logo": "https://logo.clearbit.com/groww.in",
+        "title": "Data Scientist",
+        "location": "Bangalore",
+        "salary": "₹60k",
+        "tags": [
+            "ML",
+            "Data"
+        ],
+        "recruiter": {
+            "name": "Sidd"
+        },
+        "applications": 250,
+        "status": "Verified",
+        "score": 9.4,
+        "posted": "3 days ago",
+        "reqs": "Python/R expertise",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 45,
+        "company": "Khatabook",
+        "logo": "https://logo.clearbit.com/khatabook.com",
+        "title": "Merchant Success",
+        "location": "Bangalore",
+        "salary": "₹25k",
+        "tags": [
+            "Sales",
+            "Hindi"
+        ],
+        "recruiter": {
+            "name": "Ravi"
+        },
+        "applications": 400,
+        "status": "Verified",
+        "score": 8.2,
+        "posted": "5 days ago",
+        "reqs": "Fluency in regional languages",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Sales",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 46,
+        "company": "Cars24",
+        "logo": "https://logo.clearbit.com/cars24.com",
+        "title": "Tech Inspection",
+        "location": "Gurugram",
+        "salary": "₹28k",
+        "tags": [
+            "Auto",
+            "Tech"
+        ],
+        "recruiter": {
+            "name": "Sunny"
+        },
+        "applications": 190,
+        "status": "Verified",
+        "score": 8.5,
+        "posted": "Today",
+        "reqs": "Mechanical diploma preferred",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Engineering",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 47,
+        "company": "Myntra",
+        "logo": "https://logo.clearbit.com/myntra.com",
+        "title": "Fashion Designer",
+        "location": "Bangalore",
+        "salary": "₹40k",
+        "tags": [
+            "Fashion",
+            "Adobe"
+        ],
+        "recruiter": {
+            "name": "Richa"
+        },
+        "applications": 850,
+        "status": "Verified",
+        "score": 9.0,
+        "posted": "2 days ago",
+        "reqs": "Proficiency in Illustrator/PS",
+        "type": "Hybrid",
+        "timing": "Full-time",
+        "category": "Design",
+        "workingDays": "5 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 48,
+        "company": "Urban Company",
+        "logo": "https://logo.clearbit.com/urbancompany.com",
+        "title": "Category Manager",
+        "location": "Gurugram",
+        "salary": "₹38k",
+        "tags": [
+            "Category",
+            "Growth"
+        ],
+        "recruiter": {
+            "name": "Varun"
+        },
+        "applications": 280,
+        "status": "Verified",
+        "score": 8.3,
+        "posted": "1 day ago",
+        "reqs": "MBA students preferred",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "5 Days",
+        "userType": "Graduates",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 49,
+        "company": "Licious",
+        "logo": "https://logo.clearbit.com/licious.in",
+        "title": "Supply Chain Excellence",
+        "location": "Bangalore",
+        "salary": "₹30k",
+        "tags": [
+            "SCM",
+            "Ops"
+        ],
+        "recruiter": {
+            "name": "Prateek"
+        },
+        "applications": 170,
+        "status": "Verified",
+        "score": 8.7,
+        "posted": "4 days ago",
+        "reqs": "Detail oriented",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    },
+    {
+        "id": 50,
+        "company": "Zepto",
+        "logo": "https://logo.clearbit.com/zeptonow.com",
+        "title": "Quick Commerce Ops",
+        "location": "Mumbai",
+        "salary": "₹45k",
+        "tags": [
+            "Ops",
+            "Strategy"
+        ],
+        "recruiter": {
+            "name": "Adit"
+        },
+        "applications": 600,
+        "status": "Verified",
+        "score": 9.6,
+        "posted": "Today",
+        "reqs": "High energy workspace enthusiast",
+        "type": "On-site",
+        "timing": "Full-time",
+        "category": "Operations",
+        "workingDays": "6 Days",
+        "userType": "Students",
+        "paymentType": "Paid"
+    }
+]

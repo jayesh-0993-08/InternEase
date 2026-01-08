@@ -1,0 +1,435 @@
+.container {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Progress Bar */
+.progressWrapper {
+    width: 100%;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--glass-border);
+    background: rgba(15, 17, 21, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.stepInfo {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--secondary);
+    margin-bottom: 1rem;
+}
+
+.progressBar {
+    height: 6px;
+    background: var(--glass-border);
+    border-radius: 3px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progressFill {
+    height: 100%;
+    background: var(--primary-gradient);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* Typography */
+.title {
+    font-size: 2.75rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    margin-bottom: 3.5rem;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+/* Step 1: Import Cards */
+.importOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    max-width: 450px;
+}
+
+.importButton {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    color: var(--foreground);
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    backdrop-filter: blur(4px);
+}
+
+.importButton:hover {
+    background: var(--card-border);
+    border-color: var(--primary);
+    transform: translateX(8px);
+}
+
+.importButton i {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+/* Pro Tip Card */
+.proTipCard {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    backdrop-filter: blur(12px);
+    position: relative;
+}
+
+.proTipCard::before {
+    content: '"';
+    position: absolute;
+    top: 1rem;
+    left: 1.5rem;
+    font-size: 4rem;
+    color: var(--primary);
+    opacity: 0.2;
+    font-family: serif;
+}
+
+.avatarCircle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--primary);
+}
+
+.quote {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--foreground);
+    font-style: italic;
+}
+
+.author {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Step 2: Category Layout */
+.workflowLayout {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 4rem;
+}
+
+.categoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    border-right: 1px solid var(--glass-border);
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-right: 1.5rem;
+}
+
+.categoryItem {
+    padding: 0.875rem 1.25rem;
+    background: transparent;
+    border: 1px solid transparent;
+    text-align: left;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    color: var(--secondary);
+    transition: all 0.2s ease;
+}
+
+.categoryItem:hover {
+    color: var(--foreground);
+    background: var(--glass-bg);
+}
+
+.categoryItem_active {
+    background: var(--glass-bg);
+    border-color: var(--glass-border);
+    color: var(--primary);
+    font-weight: 700;
+    box-shadow: inset 4px 0 0 var(--primary);
+}
+
+.specialtyGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.checkboxItem {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1rem;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.checkboxItem:hover {
+    border-color: var(--primary);
+    background: rgba(59, 130, 246, 0.05);
+}
+
+.checkbox {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    accent-color: var(--primary);
+    border-radius: 4px;
+}
+
+/* Footer Navigation */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(15, 17, 21, 0.9);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--glass-border);
+    padding: 1.25rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.backBtn {
+    padding: 0.75rem 2rem;
+    border: 1px solid var(--glass-border);
+    background: transparent;
+    color: var(--secondary);
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.backBtn:hover {
+    color: var(--foreground);
+    border-color: var(--foreground);
+}
+
+.nextBtn {
+    padding: 0.75rem 2.5rem;
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.nextBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.nextBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Rates Step */
+.rateRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.rateInfo {
+    flex: 1;
+}
+
+.rateLabel {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+.rateDesc {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    line-height: 1.5;
+}
+
+.rateInputWrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.currencyInput {
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    width: 140px;
+    text-align: right;
+    font-size: 1.25rem;
+    color: var(--foreground);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+/* Date input specific styles */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.currencyInput:focus {
+    border-color: var(--primary);
+}
+
+.currencyInput[readOnly] {
+    cursor: default;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Review Styles */
+.reviewCard {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.reviewItem {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.reviewLabel {
+    color: var(--secondary);
+    font-weight: 500;
+}
+
+.reviewValue {
+    color: var(--foreground);
+    font-weight: 600;
+}
+
+/* Skill Tags */
+.skillTag {
+    background: var(--primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+.skillRemove {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 0;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    opacity: 0.8;
+}
+
+.skillRemove:hover {
+    opacity: 1;
+}
+
+/* Animations */
+.fadeEnterActive {
+    animation: wizardFadeIn 0.5s ease-out;
+}
+
+@keyframes wizardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive fixes */
+@media (max-width: 768px) {
+    .workflowLayout {
+        grid-template-columns: 1fr;
+    }
+
+    .categoryList {
+        border-right: none;
+        border-bottom: 1px solid var(--glass-border);
+        padding-right: 0;
+        padding-bottom: 1.5rem;
+        max-height: 200px;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+}

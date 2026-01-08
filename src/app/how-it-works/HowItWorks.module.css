@@ -1,0 +1,170 @@
+.container {
+    padding-top: 100px;
+    background: var(--background);
+    min-height: 100vh;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: left;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    color: var(--foreground);
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--secondary);
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 4rem;
+}
+
+.verifiable {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    margin-bottom: 8rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 2rem;
+}
+
+.sectionReverse {
+    flex-direction: row-reverse;
+}
+
+.content {
+    flex: 1;
+}
+
+.imageWrapper {
+    flex: 1;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--glass-border);
+    transition: transform 0.3s ease;
+}
+
+.imageWrapper:hover {
+    transform: translateY(-10px);
+}
+
+.stepNumber {
+    width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--foreground);
+}
+
+.highlight {
+    color: var(--primary);
+}
+
+.bulletList {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.bullet {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 1rem;
+    color: var(--secondary);
+    line-height: 1.6;
+}
+
+.bullet::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 1rem;
+}
+
+.bottomBanner {
+    background: var(--primary-gradient);
+    padding: 6rem 2rem;
+    text-align: center;
+    color: white;
+}
+
+.bannerTitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+}
+
+.footer {
+    padding: 2rem;
+    border-top: 1px solid var(--glass-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: var(--secondary);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 968px) {
+
+    .section,
+    .sectionReverse {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .stepNumber {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .buttonGroup {
+        justify-content: center;
+    }
+}
