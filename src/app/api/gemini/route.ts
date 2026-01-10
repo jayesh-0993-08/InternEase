@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
+// Gemini API integration for InternEase AI chatbot
+
 export async function POST(req: NextRequest) {
   try {
     const { prompt, history } = await req.json();
