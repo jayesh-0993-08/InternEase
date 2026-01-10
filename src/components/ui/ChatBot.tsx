@@ -30,33 +30,24 @@ export const ChatBot = () => {
         setLoading(true);
 
         try {
-            // Include message history for context
-            const history = messages.map(msg => ({
-                role: msg.role === 'model' ? 'model' : 'user',
-                parts: [{ text: msg.text }]
-            }));
-
             const response = await fetch('/api/gemini', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
                 },
-                body: JSON.stringify({
-                    prompt: userMessage,
-                    history: history
-                }),
+                body: JSON.stringify({ prompt: userMessage }),
             });
 
-            const data = await response.json();
-
             if (!response.ok) {
-                throw new Error(data.error || 'Failed to get response');
+                const errorData = await response.json();
+                throw new Error(errorData.error || 'Failed to get response');
             }
 
+            const data = await response.json();
             setMessages(prev => [...prev, { role: 'model', text: data.text }]);
-        } catch (error: any) {
+        } catch (error) {
             console.error('Gemini Error:', error);
-            setMessages(prev => [...prev, { role: 'model', text: `Error: ${error.message}` }]);
+            setMessages(prev => [...prev, { role: 'model', text: 'Sorry, I encountered an error. Please check your API key setup.' }]);
         } finally {
             setLoading(false);
         }
