@@ -1,7 +1,5 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
-const apiKey = 'AIzaSyDyqvEYJK6BeHHG5NZX4k2hZWNh5XS5cLg';
-const genAI = new GoogleGenerativeAI(apiKey);
 
 async function listModels() {
     try {
