@@ -42,6 +42,128 @@
     color: var(--foreground);
 }
 
+.dropdownContainer {
+    position: relative;
+}
+
+.exploreBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0;
+}
+
+.chevron {
+    font-size: 0.7rem;
+    transition: transform 0.3s ease;
+    color: var(--secondary);
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+    color: var(--primary);
+}
+
+.dropdownMenu {
+    position: absolute;
+    top: calc(100% + 1rem);
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 340px;
+    background: rgba(var(--background-rgb, 10, 10, 15), 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 0.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    animation: fadeIn 0.2s ease;
+}
+
+/* Bridge element to prevent gap between button and menu */
+.dropdownMenu::before {
+    content: '';
+    position: absolute;
+    top: -1rem;
+    left: 0;
+    right: 0;
+    height: 1rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.dropdownItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 14px;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    text-decoration: none;
+    cursor: pointer;
+    margin-bottom: 0.25rem;
+}
+
+.dropdownItem:last-child {
+    margin-bottom: 0;
+}
+
+.dropdownItem:hover {
+    background: var(--glass-bg);
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.itemIcon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--glass-bg) 0%, rgba(var(--primary-rgb, 88, 112, 255), 0.05) 100%);
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    transition: all 0.25s;
+}
+
+.dropdownItem:hover .itemIcon {
+    transform: scale(1.05);
+    border-color: var(--primary);
+    box-shadow: 0 0 20px rgba(var(--primary-rgb, 88, 112, 255), 0.2);
+}
+
+.itemContent {
+    flex: 1;
+}
+
+.itemTitle {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--foreground);
+    margin-bottom: 0.25rem;
+}
+
+.itemDescription {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    line-height: 1.4;
+}
+
 .actions {
     display: flex;
     gap: 1rem;

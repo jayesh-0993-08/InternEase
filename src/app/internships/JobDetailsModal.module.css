@@ -1,0 +1,354 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 2rem;
+}
+
+.modal {
+    background: var(--background);
+    width: 100%;
+    max-width: 800px;
+    max-height: 90vh;
+    border-radius: 20px;
+    position: relative;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--glass-border);
+}
+
+.closeBtn {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--secondary);
+    cursor: pointer;
+    z-index: 10;
+    transition: color 0.2s;
+}
+
+.closeBtn:hover {
+    color: var(--foreground);
+}
+
+.header {
+    padding: 3rem 3rem 2rem 3rem;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--foreground);
+    margin-bottom: 0.75rem;
+}
+
+.companyLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--success);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.companyLink:hover {
+    text-decoration: underline;
+}
+
+.metaInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    color: var(--secondary);
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.applyBtn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.applyBtn:hover {
+    background: #059669;
+}
+
+.iconBtn {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    border-radius: 8px;
+    color: var(--secondary);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.iconBtn:hover {
+    background: var(--glass-border);
+    color: var(--foreground);
+}
+
+.content {
+    padding: 0 3rem 3rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sectionCard {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.sectionTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+}
+
+.sectionSubtitle {
+    font-size: 0.9rem;
+    color: var(--secondary);
+    margin-bottom: 1.5rem;
+}
+
+.insightRow {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.insightIcon {
+    font-size: 1.25rem;
+    color: var(--secondary);
+}
+
+.insightContent {
+    flex: 1;
+}
+
+.insightLabel {
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.addSkillsBtn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: 1px solid var(--glass-border);
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    color: var(--foreground);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: all 0.2s;
+}
+
+.addSkillsBtn:hover {
+    background: var(--glass-bg);
+    border-color: var(--primary);
+}
+
+.skillInputContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    max-width: 300px;
+}
+
+.skillInput {
+    background: var(--background);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    color: var(--foreground);
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.skillInput:focus {
+    border-color: var(--primary);
+}
+
+.skillInputActions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.experienceQuery {
+    font-size: 0.9rem;
+    color: var(--secondary);
+    margin-bottom: 0.75rem;
+}
+
+.btnGroup {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.smallBtn {
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--glass-border);
+    background: none;
+    color: var(--foreground);
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.smallBtn:hover {
+    background: var(--glass-border);
+}
+
+.detailItem {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.detailItem:last-child {
+    margin-bottom: 0;
+}
+
+.labelTag {
+    background: rgba(var(--primary-rgb), 0.05);
+    color: var(--foreground);
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    display: inline-block;
+}
+
+.locationText {
+    color: var(--secondary);
+    font-size: 1rem;
+}
+
+.historySection {
+    margin-top: 0.5rem;
+}
+
+.fullDescription {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.descriptionTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+}
+
+.descriptionJobTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-top: 1.5rem;
+}
+
+.descriptionText {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--secondary);
+}
+
+.descriptionSectionTitle {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.descriptionList {
+    padding-left: 1.25rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.descriptionList li {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--secondary);
+}
+
+.footerSection {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.footerText {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    line-height: 1.6;
+}
+
+.footerEmail {
+    font-weight: 700;
+    color: var(--foreground);
+}
+
+@media (max-width: 640px) {
+    .modal {
+        max-height: 100vh;
+        border-radius: 0;
+    }
+
+    .header,
+    .content {
+        padding: 1.5rem;
+    }
+}
